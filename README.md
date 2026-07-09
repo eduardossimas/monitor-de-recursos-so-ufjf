@@ -1,14 +1,15 @@
 # Monitor de Recursos do Sistema
 
-Grupo 10
-Alunos: Bernardo Silva Sant’ Ana de Oliveira
-        Dayane Guimarães Godoy
-        Eduardo Salzer Simas
-        Kauã Pinto Silveira
-        Rafael Melo Pires
+Trabalho prático desenvolvido para a disciplina de **Sistemas Operacionais**. O objetivo deste projeto é implementar um monitor de CPU, memória e processos utilizando **duas abordagens distintas** em Python, demonstrando na prática conceitos fundamentais como escalonamento, gerência de memória e estados de processo.
 
+---
 
-Trabalho da disciplina de **Sistemas Operacionais** — implementação de um monitor de CPU, memória e processos em Python usando **duas abordagens** distintas para demonstrar conceitos de escalonamento, gerência de memória e estados de processo.
+## 👥 Grupo 10 - Integrantes
+* **Bernardo Silva Sant’ Ana de Oliveira**
+* **Dayane Guimarães Godoy**
+* **Eduardo Salzer Simas**
+* **Kauã Pinto Silveira**
+* **Rafael Melo Pires**
 
 ---
 
